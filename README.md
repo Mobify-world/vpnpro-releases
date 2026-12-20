@@ -1,61 +1,74 @@
-# VPN Pro Releases
+<p align="center">
+  <a href="https://vpn.pro">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/vpn-pro-logo-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/vpn-pro-logo-light.png">
+      <img alt="VPN Pro" src="./assets/vpn-pro-logo-light.png" width="220">
+    </picture>
+  </a>
+</p>
 
-Public releases for the VPN Pro desktop app on macOS and Windows. Each GitHub Release carries the signed installers and a `config.json`, and the app checks the latest release at startup to decide whether to show an update prompt.
+<h1 align="center">VPN Pro for Desktop</h1>
+
+<p align="center">
+  Official desktop releases for <strong>VPN Pro</strong> on macOS and Windows.
+</p>
+
+<p align="center">
+  <a href="https://vpn.pro">Website</a> ·
+  <a href="https://vpn.pro/downloads/">Downloads</a> ·
+  <a href="https://vpn.pro/contact/">Support</a> ·
+  <a href="https://vpn.pro/privacy-policy/">Privacy Policy</a>
+</p>
+
+---
 
 ## Download
 
-These links always point at the latest published release.
+| Platform | Installer | Details |
+| --- | --- | --- |
+| **macOS** | [VPN-Pro-mac.pkg](https://github.com/Mobify-world/vpnpro-releases/releases/latest/download/VPN-Pro-mac.pkg) | Universal (Apple Silicon and Intel), signed and notarized |
+| **Windows** | [VPN-Pro-win-setup.exe](https://github.com/Mobify-world/vpnpro-releases/releases/latest/download/VPN-Pro-win-setup.exe) | x64 and ARM64, signed |
 
-- macOS, universal PKG (Apple Silicon and Intel), signed and notarized: [VPN-Pro-mac.pkg](https://github.com/Mobify-world/vpnpro-releases/releases/latest/download/VPN-Pro-mac.pkg)
-- Windows installer for x64 and arm64, signed: [VPN-Pro-win-setup.exe](https://github.com/Mobify-world/vpnpro-releases/releases/latest/download/VPN-Pro-win-setup.exe)
+These links always point to the latest release. You can also browse all versions on the [Releases](https://github.com/Mobify-world/vpnpro-releases/releases) page or download from [vpn.pro/downloads](https://vpn.pro/downloads/).
 
-## Updates
+## Installation
 
-At startup the app reads [config.json](https://github.com/Mobify-world/vpnpro-releases/releases/latest/download/config.json) from the latest published release.
+- **macOS:** open `VPN-Pro-mac.pkg` and follow the installer steps.
+- **Windows:** run `VPN-Pro-win-setup.exe` and approve the Windows prompt.
 
-If that version is higher than the installed version:
+Only download VPN Pro from this repository or [vpn.pro](https://vpn.pro). All official installers are code-signed.
 
-- `force` true shows a full-screen cover asking the user to update.
-- `force` false shows a dialog with Update and Ignore on each launch.
+## Automatic Updates
 
-If GitHub can't be reached, the app keeps working. Lower or equal versions are ignored. Drafts and pre-releases are never picked up.
+VPN Pro checks for updates when it starts and notifies you when a new version is ready. Updates preserve your settings and saved preferences. Critical security updates may require updating before continuing.
 
-## config.json
+### Update Experience
 
-```json
-{
-  "version": "1.2.0",
-  "force": false,
-  "description": "One short line, max 90 characters"
-}
-```
+#### Optional Update
+![Optional update dialog](./assets/update-dialog-optional.png)
 
-| Field | Meaning |
-| --- | --- |
-| `version` | Release version, `X.Y.Z`. Must match the tag `vX.Y.Z`. |
-| `force` | `true` shows a full-screen cover. `false` shows a dialog with Update and Ignore. |
-| `description` | One short line, max 90 characters. |
+#### Required Security Update
+![Required update screen](./assets/update-dialog-required.png)
 
-## Release assets
+<details>
+<summary>More update screens (progress states and system permission prompt)</summary>
 
-Every release needs these files, with these exact names:
+#### Download & Install Progress
+![Update progress states](./assets/update-progress-states.png)
 
-- `config.json`
-- `VPN-Pro-mac.pkg`
-- `VPN-Pro-win-setup.exe`
+#### System Permission & Kill Switch Notice
+![System permission step](./assets/update-admin-prompt.png)
 
-Tag format: `vX.Y.Z`, matching the `version` field in `config.json`.
-
-## Publishing
-
-Releases are created by the release workflow in the private desktop app repo.
-
-1. Stage the release as a draft.
-2. Check both installers and `config.json`.
-3. Publish the release.
-4. Use `force` true only for breaking or security releases.
-5. To roll back a bad release, unpublish it (mark as draft) so the previous release becomes latest again.
+</details>
 
 ## Support
 
-[vpn.pro/contact](https://vpn.pro/contact)
+- **Website:** [vpn.pro](https://vpn.pro)
+- **All platforms:** [vpn.pro/downloads](https://vpn.pro/downloads/)
+- **Support & contact:** [vpn.pro/contact](https://vpn.pro/contact/)
+- **Privacy policy:** [vpn.pro/privacy-policy](https://vpn.pro/privacy-policy/)
+
+---
+
+© Mobify. All rights reserved.
