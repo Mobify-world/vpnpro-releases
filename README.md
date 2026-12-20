@@ -27,16 +27,16 @@
 
 | Platform | Installer | Details |
 | --- | --- | --- |
-| **macOS** | [VPN-Pro-mac.pkg](https://github.com/Mobify-world/vpnpro-releases/releases/latest/download/VPN-Pro-mac.pkg) | Universal (Apple Silicon and Intel), signed and notarized |
-| **Windows** | [VPN-Pro-win-setup.exe](https://github.com/Mobify-world/vpnpro-releases/releases/latest/download/VPN-Pro-win-setup.exe) | x64 and ARM64, signed |
+| **macOS** | `.pkg` | Universal (Apple Silicon and Intel), signed and notarized |
+| **Windows** | `.exe` | x64 and ARM64, signed |
 | **Linux** | Coming soon | Desktop installer coming soon |
 
-These links always point to the latest release. You can also browse all versions on the [Releases](https://github.com/Mobify-world/vpnpro-releases/releases) page or download from [vpn.pro/downloads](https://vpn.pro/downloads/).
+Download the latest installer from the [Releases](https://github.com/Mobify-world/vpnpro-releases/releases) page or from [vpn.pro/downloads](https://vpn.pro/downloads/).
 
 ## Installation
 
-- **macOS:** open `VPN-Pro-mac.pkg` and follow the installer steps.
-- **Windows:** run `VPN-Pro-win-setup.exe` and approve the Windows prompt.
+- **macOS:** open the downloaded `VPNPro-<version>.pkg` installer and follow the installer steps.
+- **Windows:** run the downloaded `VPNPro-<version>.exe` installer and approve the Windows prompt.
 - **Linux:** coming soon.
 
 Only download VPN Pro from this repository or [vpn.pro](https://vpn.pro). All official installers are code-signed.
